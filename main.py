@@ -124,7 +124,7 @@ for i, fname in enumerate(fnames, start=1):
     add_raw_info_to_product(product_items, raw)
 
 # Save report
-report.save(os.path.join('out_report', 'report.html'), overwrite=True, verbose=False)
+report.save(os.path.join('out_report', 'report.html'), overwrite=True, verbose=False, open_browser=False)
 
 # == CREATE PRODUCT JSON ==
 create_product_json(product_items)
